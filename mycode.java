@@ -1,6 +1,1 @@
-THIS IS MY JAVA CODE
-JJJJJJJJJJJ
-AAAAAAAAAAA
-VVVVVVVVVVV
-AAAAAAAAAAA
-
+this is new feature added in this java code.
